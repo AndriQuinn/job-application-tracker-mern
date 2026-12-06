@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+:root {
+  --grad: linear-gradient(135deg, #5de0e6 0%, #004aad 100%);
+  --cyan: #5de0e6;
+  --active-nav: linear-gradient(135deg,rgba(93,224,230,.1), rgba(0,74,173,.1));
+}
+
+.box-shadow-cyan-bottom {
+  box-shadow: 0rem 1rem 16rem -1.5rem var(--cyan);
+}
+
+@theme inline {
+    --color-black: #0d1117;
+    --color-cyan: #5de0e6;
+    --color-gray: #8b949e;
+    --color-lightgray: #161b22;
+}
+
+.bg-gradient-blue {
+  background: var(--grad) !important; 
+}
+
+.text-gradient-blue {
+  background: var(--grad) !important; 
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
