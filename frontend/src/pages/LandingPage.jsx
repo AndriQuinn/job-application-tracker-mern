@@ -35,7 +35,6 @@ function Hero() {
 
 function LandingNavbar() {
     return (
-        // <nav className="bg-black flex flex-row justify-between py-5 px-10 border z-10 box-shadow-cyan-bottom sticky" >
         <nav className="flex flex-row z-10 box-shadow-cyan-bottom bg-transparent-black justify-between items-center px-5 py-4 border-b border-darkgray top-0 sticky w-full md:px-16">
             <div className="flex flex-row items-center gap-x-5">
                 <IconComponent icon={"paper-plane.svg"} size={30} alt={"logo icon"}/>

@@ -1,9 +1,7 @@
-// import "@/app/globals.css";
 import IconComponent from "../components/ui/IconComponent";
 import AppSideBar from "../components/ui/AppSidebar";
 import { ArrowUp} from "lucide-react";
 import { Plus, Folder, Clock, Activity, Coffee } from "lucide-react";
-// import { getApplicationStats, getRecentApplication } from "@/lib/dal";
 import { StatusIndicatorComponent } from "../components/ui/Status";
 import { Suspense } from "react";
 import { ButtonIcon } from "../components/ui/ButtonComponent";

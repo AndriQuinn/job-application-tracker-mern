@@ -4,7 +4,8 @@ import './App.css'
 import LandingPage from './pages/LandingPage'
 import Login from './pages/Login'
 import DashBoardPage from './pages/Dashboard'
-// import CoverLetterPage from './pages/CoverLetter'
+import CoverLetterPage from './pages/CoverLetter'
+import ApplicationPage from './pages/Application'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,7 +16,8 @@ function App() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/dashboard" element={<DashBoardPage/>}/>
-        {/* <Route path="/cover-letter" element={<CoverLetterPage/>}/> */}
+        <Route path="/cover-letter" element={<CoverLetterPage/>}/>
+        <Route path="/applications" element={<ApplicationPage/>}/>
       </Routes>
     </>
   )
