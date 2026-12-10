@@ -5,11 +5,11 @@ import { Calendar, Trash2 } from "lucide-react";
 import IconComponent from "../components/ui/IconComponent";
 import { ButtonIcon } from "../components/ui/ButtonComponent";
 import AppSideBar from "../components/ui/AppSidebar";
-// import Modal from "@/components/Modal";
-// import { useModal } from "@/context/ModalContext";
+import { PopUpDeleteModal } from "../components/ui/PopUpDeleteModal";
+import { useModal } from "../context/ModalContext";
 import { formatDateDisplay } from "../lib/utils/formatDate";
-// import { PopUpDeleteModal } from "@/components/PopUpDeleteModal";
 import {toast} from "sonner"
+import Modal from "../components/ui/Modal";
 // import MobileNavbar from "@/components/layout/MobileNavbar";
 
 export default function ApplicationPage() {
@@ -18,7 +18,7 @@ export default function ApplicationPage() {
 
     return (
         <>
-            {/* <Modal/> */}
+            <Modal/>
             <div className="grid grid-cols-1 bg-slate-50 min-h-screen lg:grid-cols-6">
                 {/* <MobileNavbar/> */}
                 <AppSideBar/>
@@ -85,19 +85,19 @@ function ApplicationPanel({status, applicationList}) {
 
 function ApplicationBox({application}) {
 
-    // const { setOpen, setContent } = useModal()
+    const { setOpen, setContent } = useModal()
 
-    // async function deleteApplicationTrigger() { 
-    //     const result = await deleteApplication(application.application_id) 
-    //     if (!result.success) toast.error("Sorry something went wrong!")
-    //     toast.success("Application deleted!")
-    //     setOpen(false)
-    // }
+    async function deleteApplicationTrigger() { 
+        // const result = await deleteApplication(application.application_id) 
+        // if (!result.success) toast.error("Sorry something went wrong!")
+        toast.success("Application deleted!")
+        setOpen(false)
+    }
     
-    // function  handleDeleteApplication() {
-    //     setContent(<PopUpDeleteModal onClose={() => setOpen(false)} onConfirm={deleteApplicationTrigger} applicationName={`${application.company} - ${application.position}`}/>)
-    //     setOpen(true)
-    // }
+    function  handleDeleteApplication() {
+        setContent(<PopUpDeleteModal onClose={() => setOpen(false)} onConfirm={deleteApplicationTrigger} applicationName={`${application.company} - ${application.position}`}/>)
+        setOpen(true)
+    }
 
     return (
         <a href={`/applications/${application.application_id}`} className="flex flex-col bg-white p-3 rounded-xl border border-slate-200 gap-y-4 w-full group transition hover:-translate-y-1">
